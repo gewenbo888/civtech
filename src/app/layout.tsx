@@ -12,13 +12,15 @@ export const metadata: Metadata = {
   authors: [{ name: "Gewenbo", url: "https://psyverse.fun" }],
   alternates: { canonical: "/", languages: { en: "/", "zh-CN": "/", "x-default": "/" } },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "civ/tech · Civilization-Scale Lab · 文明级实验室" }],
     title: "civ/tech · 10 Platforms for the 2035 Stack",
     description: "Interactive bilingual demos of the technology stack of the next decade.",
     url: "https://civtech.psyverse.fun/",
     siteName: "Psyverse",
     type: "website", locale: "en_US", alternateLocale: ["zh_CN"],
   },
-  twitter: { card: "summary_large_image", title: "civ/tech · 2035 之栈的十个平台", description: "AI scientists, chip war, BCI, robot fleets, fusion, quantum, more." },
+  twitter: {
+    images: ["/twitter-image.png"], card: "summary_large_image", title: "civ/tech · 2035 之栈的十个平台", description: "AI scientists, chip war, BCI, robot fleets, fusion, quantum, more." },
   robots: { index: true, follow: true },
   other: { "theme-color": "#3a6e62" },
 };
